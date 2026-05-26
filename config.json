@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configdncrypt",
+        "uuid": 5763546,
+        "checksum": "zpygyp"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
